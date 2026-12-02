@@ -2047,6 +2047,16 @@ dialog.wide {
   margin-top: 6px;
 }
 
+/* Phones: iOS zooms the page into any text field under 16px on tap. Keep
+   every field at 16px on touch screens so forms stay put while typing. */
+@media (pointer: coarse) {
+  input:not([type="checkbox"]):not([type="radio"]):not([type="range"]),
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
 
       .apply { min-height: 100dvh; padding: 34px 16px 80px; }
       .apply-wrap { width: min(720px, 100%); margin: 0 auto; }
